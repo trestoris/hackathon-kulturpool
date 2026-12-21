@@ -1,4 +1,4 @@
-Veryfakation — Uncovering False Connections Between Objects
+## Veryfakation — Reviewing Links Between Kulturpool and Wikidata
 
 A review tool for proposed links between Kulturpool collection records and Wikidata, built at [Hack the Pool in Vienna](https://kulturpool.at/inhalte/hack-the-pool-2026).
 
